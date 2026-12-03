@@ -1,0 +1,42 @@
+country,customers,revenue,revenue_pct
+United Kingdom,5334,14288758.75,83.7
+EIRE,3,586626.08,3.4
+Netherlands,22,549773.41,3.2
+Germany,106,383191.95,2.2
+France,93,309685.56,1.8
+Australia,14,168452.79,1.0
+Spain,35,96399.08,0.6
+Switzerland,22,95543.29,0.6
+Sweden,19,86045.14,0.5
+Denmark,9,66133.87,0.4
+Belgium,28,56787.90,0.3
+Portugal,23,46609.52,0.3
+Channel Islands,13,44030.33,0.3
+Japan,10,43023.91,0.3
+Norway,12,38575.36,0.2
+Italy,17,28937.50,0.2
+Cyprus,10,25439.34,0.1
+Finland,13,25180.10,0.1
+Austria,11,19223.21,0.1
+Greece,5,18711.19,0.1
+Singapore,1,13158.16,0.1
+Israel,4,10415.24,0.1
+Poland,6,10214.29,0.1
+United Arab Emirates,4,8897.19,0.1
+Unspecified,6,8607.35,0.1
+USA,8,7920.01,0.0
+Iceland,1,4921.53,0.0
+Lithuania,1,4892.68,0.0
+Malta,2,4757.34,0.0
+Canada,5,4332.10,0.0
+Thailand,1,3070.54,0.0
+RSA,2,1933.74,0.0
+Lebanon,1,1693.88,0.0
+Brazil,2,1411.87,0.0
+Bahrain,2,1354.37,0.0
+European Community,1,1159.25,0.0
+Korea,2,1118.51,0.0
+Czech Republic,1,786.74,0.0
+West Indies,1,536.41,0.0
+Saudi Arabia,1,145.92,0.0
+Nigeria,1,112.57,0.0
