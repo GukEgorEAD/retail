@@ -1,0 +1,12 @@
+# Исходные данные большие, GitHub не принимает файлы больше 100 МБ
+data/*.csv
+data/*.xlsx
+data/*.zip
+
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
